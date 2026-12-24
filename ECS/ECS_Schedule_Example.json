@@ -137,7 +137,7 @@
                 "IpProtocol": "tcp",
                 "FromPort": "22",
                 "ToPort": "22",
-                "CidrIp": "192.168.1.0/0"
+                "CidrIp": "192.168.1.0/24"
             }
         },
         "EcsSecurityGroupALBports": {

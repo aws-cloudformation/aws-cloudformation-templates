@@ -61,9 +61,9 @@ Parameters:
     ConstraintDescription: must be a valid EC2 instance type.
 
   SSHLocation:
-    Description: Lockdown SSH access to the bastion host (default can be accessed from anywhere)
+    Description: Lockdown SSH access to the bastion host
     Type: String
-    Default: 198.162.1.0/0
+    Default: 192.168.1.0/24
     MinLength: "9"
     MaxLength: "18"
     AllowedPattern: (\d{1,3})\.(\d{1,3})\.(\d{1,3})\.(\d{1,3})/(\d{1,2})
